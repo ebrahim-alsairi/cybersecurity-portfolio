@@ -46,7 +46,7 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
   - Issued by: Asia Pacific University (APU) – Cisco Academy
   - Date: 24–25 November 2025
   - Skills: Cisco Packet Tracer, Computer Networking, Network Design
-  - <img width="948" height="552" alt="image" src="https://github.com/user-attachments/assets/dc2839a7-5fae-4d77-a5b9-88550ee54343" />
+  
 
 
 ---
