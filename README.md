@@ -37,6 +37,10 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
 - Getting Started in Cybersecurity 3.0
 - Google Cloud Learning Programs
 - AWS Cendekiawan Malaysia AI Learning Path
+- - **Cisco Packet Tracer Competition – Certificate of Participation**
+  - Issued by: Asia Pacific University (APU) – Cisco Academy
+  - Date: 24–25 November 2025
+  - Skills: Cisco Packet Tracer, Computer Networking, Network Design
 
 ---
 
