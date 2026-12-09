@@ -1,30 +1,42 @@
 # Hi, I'm Ebrahim Al Sairi 👋
 
-### Cybersecurity Undergraduate | APU Malaysia
+### Cybersecurity Undergraduate | Asia Pacific University (APU), Malaysia
 
 I'm a Bachelor of Information Technology (Cyber Security) student at Asia Pacific University (APU), Malaysia.
 
-I'm passionate about Cybersecurity, Network Security, Linux Administration, and Cloud Computing. I enjoy learning new technologies and developing practical technical skills.
+I'm passionate about Cybersecurity, Network Security, Linux Administration, and Cloud Computing. I enjoy exploring new technologies, solving technical challenges, and developing practical IT skills.
 
 ---
 
 ## 🎓 Education
 
-- Asia Pacific University (APU)
+- **Asia Pacific University (APU), Malaysia**
 - Bachelor of Information Technology (Cyber Security)
 
 ---
 
 ## 🛠️ Technical Skills
 
-- Cybersecurity
+**Cybersecurity & Networking**
+- Cybersecurity Fundamentals
 - Network Security
 - Cisco Networking
+- CCNA Networking Concepts
+
+**Systems & Cloud**
 - Linux Administration
 - Cloud Computing
-- Git & GitHub
+- Red Hat Linux
+
+**Programming & Development**
 - Python
 - C++
+- Git & GitHub
+
+**Tools & Technologies**
+- Cisco Packet Tracer
+- Git
+- GitHub
 
 ---
 
@@ -33,21 +45,12 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
 - CCNA: Introduction to Networks
 - CCNA: Switching, Routing, and Wireless Essentials
 - Red Hat System Administration I (RH124)
-- Getting Started with Linux Fundamentals (RH104)
-- Getting Started in Cybersecurity 3.0
+- Red Hat Linux Fundamentals (RH104)
+- Fortinet: Getting Started in Cybersecurity 3.0
+- Cisco Packet Tracer Competition – Certificate of Participation
+- Reactive Agents: Building with LangGraph Workshop 2
 - Google Cloud Learning Programs
 - AWS Cendekiawan Malaysia AI Learning Path
-- - **Red Hat Training: Getting Started with Linux Fundamentals (RH104)**
-  - Issued by: Red Hat
-  - Date: September 28, 2026
-  - Duration: 16 Credit Hours
-  - Type: Certificate of Attendance
-- - **Cisco Packet Tracer Competition – Certificate of Participation**
-  - Issued by: Asia Pacific University (APU) – Cisco Academy
-  - Date: 24–25 November 2025
-  - Skills: Cisco Packet Tracer, Computer Networking, Network Design
-  
-
 
 ---
 
@@ -56,6 +59,15 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
 - Cisco Packet Tracer Competition – APU
 - Reactive Agents: Building with LangGraph Workshop 2
 - Google Cloud Learning Programs
+
+---
+
+## 💻 Projects
+
+- Cybersecurity Projects
+- Network Infrastructure Design
+- Web Application Development
+- CTF Challenges & Practical Labs
 
 ---
 
@@ -74,4 +86,4 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
 
 ---
 
-⭐ Always learning. Always building. Always improving.
+⭐ Always Learning | Always Building | Always Improving
