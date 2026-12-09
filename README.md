@@ -37,6 +37,12 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
 - Getting Started in Cybersecurity 3.0
 - Google Cloud Learning Programs
 - AWS Cendekiawan Malaysia AI Learning Path
+- - **Red Hat Training: Getting Started with Linux Fundamentals (RH104)**
+  - Issued by: Red Hat
+  - Date: September 28, 2026
+  - Duration: 16 Credit Hours
+  - Type: Certificate of Attendance
+  - [View Certificate](Red-Hat-Linux-Fundamentals-RH104-2026.pdf)
 - - **Cisco Packet Tracer Competition – Certificate of Participation**
   - Issued by: Asia Pacific University (APU) – Cisco Academy
   - Date: 24–25 November 2025
