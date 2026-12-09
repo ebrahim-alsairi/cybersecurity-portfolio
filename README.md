@@ -42,7 +42,6 @@ I'm passionate about Cybersecurity, Network Security, Linux Administration, and 
   - Date: September 28, 2026
   - Duration: 16 Credit Hours
   - Type: Certificate of Attendance
-  - [View Certificate](Red-Hat-Linux-Fundamentals-RH104-2026.pdf)
 - - **Cisco Packet Tracer Competition – Certificate of Participation**
   - Issued by: Asia Pacific University (APU) – Cisco Academy
   - Date: 24–25 November 2025
