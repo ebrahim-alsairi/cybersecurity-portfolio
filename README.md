@@ -33,8 +33,10 @@ These are course records. They are separate from professional certification exam
 
 - **Networking:** VLANs, IPv4 subnetting, OSPF, EtherChannel, HSRP, DHCP, Cisco Packet Tracer
 - **Security:** network security fundamentals, port security, DHCP snooping, role-based access control
+- **Security coursework:** cryptography, digital forensics, steganography, CTF challenge analysis
 - **Systems:** Linux administration, Red Hat Linux
-- **Programming:** Java, Java Swing
+- **Programming:** Java, Java Swing, object-oriented programming
+- **Software design:** system analysis and design, UML class diagrams, Agile principles
 - **Tools:** Git and GitHub
 
 ## Current goals
