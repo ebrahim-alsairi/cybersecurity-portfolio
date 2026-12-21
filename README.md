@@ -1,89 +1,48 @@
-# Hi, I'm Ebrahim Al Sairi 👋
+# Cybersecurity Portfolio
 
-### Cybersecurity Undergraduate | Asia Pacific University (APU), Malaysia
+Certificates, training records and project links for **Ebrahim Al Sairi**, Bachelor of Information Technology (Cyber Security) student at Asia Pacific University (APU), Malaysia.
 
-I'm a Bachelor of Information Technology (Cyber Security) student at Asia Pacific University (APU), Malaysia.
+## Projects
 
-I'm passionate about Cybersecurity, Network Security, Linux Administration, and Cloud Computing. I enjoy exploring new technologies, solving technical challenges, and developing practical IT skills.
+| Project | Summary | Technologies |
+| --- | --- | --- |
+| [Multi-Branch Network Design](https://github.com/ebrahim-alsairi/Multi-Branch-Network-Design) | Four-site network with redundancy and access-layer security (university group assignment, Malacca branch) | Cisco Packet Tracer, VLANs, OSPF, EtherChannel, HSRP |
+| [Hospital Management System](https://github.com/ebrahim-alsairi/Hospital-Management-System) | Desktop application with role-based access control and an audit trail (four-person university group project) | Java, Swing |
 
----
+## Course completions and training
 
-## 🎓 Education
+| Course | Provider | Date | Record |
+| --- | --- | --- | --- |
+| CCNA: Switching, Routing, and Wireless Essentials | Cisco Networking Academy, through APU | 7 December 2026 | [Certificate](CCNA-Switching-Routing-Wireless-Essentials-2026..pdf) |
+| CCNA: Introduction to Networks | Cisco Networking Academy, through APU | 15 July 2026 | [Certificate](CCNA-Introduction-to-Networks-2026..pdf) |
+| Red Hat System Administration II (RH134) | Red Hat | 28 September 2026 | [Attendance](Red-Hat-System-Administration-II-RH134-2026.pdf) · [Verify](https://www.credly.com/badges/78bd99d2-1db3-4847-98b1-4476d9327e0e) |
+| Red Hat System Administration I (RH124) | Red Hat | 28 September 2026 | [Attendance](Red-Hat-System-Administration-I-RH124-2026.pdf) · [Verify](https://www.credly.com/badges/668b9af0-cc49-4fcd-b28f-6377d7ef58b5) |
+| Getting Started with Linux Fundamentals (RH104) | Red Hat | 28 September 2026 | [Attendance](CourseAttendance2026.pdf) · [Verify](https://www.credly.com/badges/2bc2eb19-519a-4383-a9b2-70df5e5c285b) |
+| Getting Started in Cybersecurity 3.0 | Fortinet Training Institute | 28 March 2026 | [Certificate](Fortinet-Getting-Started-in-Cybersecurity-3.0-2026.jpeg) |
 
-- **Asia Pacific University (APU), Malaysia**
-- Bachelor of Information Technology (Cyber Security)
+These are course records. They are separate from professional certification exams such as the CCNA or RHCSA.
 
----
+## Events and workshops
 
-## 🛠️ Technical Skills
+| Event | Date | Record |
+| --- | --- | --- |
+| Reactive Agents: Building with LangGraph, Workshop 2 (APU Hackthletes) | 14 July 2026 | [Participation](LangGraph-Workshop-2-2026..png) |
+| Cisco Packet Tracer Competition (APU) | 24 and 25 November 2025 | [Participation](Cisco-Packet-Tracer-Competition-2025..pdf) |
 
-**Cybersecurity & Networking**
-- Cybersecurity Fundamentals
-- Network Security
-- Cisco Networking
-- CCNA Networking Concepts
+## Skills
 
-**Systems & Cloud**
-- Linux Administration
-- Cloud Computing
-- Red Hat Linux
+- **Networking:** VLANs, IPv4 subnetting, OSPF, EtherChannel, HSRP, DHCP, Cisco Packet Tracer
+- **Security:** network security fundamentals, port security, DHCP snooping, role-based access control
+- **Systems:** Linux administration, Red Hat Linux
+- **Programming:** Java, Java Swing
+- **Tools:** Git and GitHub
 
-**Programming & Development**
-- Python
-- C++
-- Git & GitHub
+## Current goals
 
-**Tools & Technologies**
-- Cisco Packet Tracer
-- Git
-- GitHub
+- Prepare for a cybersecurity internship.
+- Build more hands-on Linux and cloud projects.
+- Strengthen practical network security skills.
 
----
+## Contact
 
-## 📜 Certifications & Training
-
-- CCNA: Introduction to Networks
-- CCNA: Switching, Routing, and Wireless Essentials
-- Red Hat System Administration I (RH124)
-- Red Hat Linux Fundamentals (RH104)
-- Fortinet: Getting Started in Cybersecurity 3.0
-- Cisco Packet Tracer Competition – Certificate of Participation
-- Reactive Agents: Building with LangGraph Workshop 2
-- Google Cloud Learning Programs
-- AWS Cendekiawan Malaysia AI Learning Path
-
----
-
-## 🏆 Activities & Achievements
-
-- Cisco Packet Tracer Competition – APU
-- Reactive Agents: Building with LangGraph Workshop 2
-- Google Cloud Learning Programs
-
----
-
-## 💻 Projects
-
-- Cybersecurity Projects
-- Network Infrastructure Design
-- Web Application Development
-- CTF Challenges & Practical Labs
-
----
-
-## 🎯 Current Goals
-
-- Developing practical Cybersecurity skills.
-- Improving Network Security knowledge.
-- Building hands-on Linux and Cloud projects.
-- Preparing for Cybersecurity Internship opportunities.
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/ebrahim-al-siri-3a5a8b41b
-
----
-
-⭐ Always Learning | Always Building | Always Improving
+[LinkedIn](https://linkedin.com/in/ebrahim-al-siri-3a5a8b41b) · [GitHub](https://github.com/ebrahim-alsairi)
